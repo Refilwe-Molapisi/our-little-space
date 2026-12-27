@@ -1,0 +1,1 @@
+export { MediaScreen as default } from "@/components/our-little-space-screens";

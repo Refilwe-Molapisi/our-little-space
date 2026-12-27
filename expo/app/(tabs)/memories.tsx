@@ -1,0 +1,1 @@
+export { MemoriesScreen as default } from "@/components/our-little-space-screens";

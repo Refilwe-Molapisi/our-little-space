@@ -1,0 +1,1 @@
+export { ProfileScreen as default } from "@/components/our-little-space-screens";

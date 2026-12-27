@@ -1,12 +1,12 @@
 {
   "expo": {
-    "name": "Untitled",
-    "slug": "p8bafc48fe9f84d78a592f028eec37688",
+    "name": "Our Little Space ♡",
+    "slug": "our-little-space",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
-    "scheme": "p8bafc48fe9f84d78a592f028eec37688",
+    "scheme": "ourlittlespace",
     "platforms": ["ios", "android", "web"],
     "ios": {
       "supportsTablet": false,
